@@ -1,0 +1,7 @@
+PASS: all 262144 matrix output elements match CPU reference (torch.float32)
+PASS: all 262144 matrix output elements match CPU reference (torch.float16)
+PASS: 256 MiB VRAM pattern 0
+PASS: 256 MiB VRAM pattern -1
+PASS: 256 MiB VRAM pattern 1431655765
+PASS: 256 MiB VRAM pattern -1431655766
+PASS: targeted light CUDA/VRAM smoke test

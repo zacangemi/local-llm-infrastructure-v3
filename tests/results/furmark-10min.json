@@ -1,0 +1,20 @@
+{
+  "status": "COMPLETED_NO_OBSERVED_LOAD_FAULTS_IDLE_COUNTER_UNRESOLVED",
+  "duration_seconds": 600,
+  "renderer": "FurMark 2.11.0.4 Vulkan 1920x1080",
+  "inno_peak_core_c": 77,
+  "inno_final_120s_core_c": 75,
+  "inno_steady_median_power_w": 349.654,
+  "inno_steady_fan_rpm": 2152,
+  "inno_steady_fan_percent": 62,
+  "observed_final_artifact_total": 0,
+  "active_thermal_flags": 0,
+  "thermal_counter_growth_steady_load_s": 0,
+  "startup_p8_counter_growth_s": 0.858679392,
+  "new_kernel_gpu_pcie_faults": [],
+  "pcie_replay_counters_before_after": [
+    0,
+    0
+  ],
+  "both_power_limits_w": 350
+}

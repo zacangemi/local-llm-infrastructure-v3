@@ -1,0 +1,4 @@
+stage,requested_seconds,status,elapsed_seconds,samples,max_core_c,max_power_w,max_fan_command_pct
+smoke,30,PASS,6.465322697999966,3,33.0,113.51,30.0
+compute,120,PASS,123.42160446599996,60,74.0,331.58,53.0
+vram,600,PASS,603.7407861150001,292,76.0,349.63,65.0

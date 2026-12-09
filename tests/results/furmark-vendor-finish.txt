@@ -1,0 +1,12 @@
+(16:36:37)	[ Demo Quick Stats ]
+(16:36:37)	- demo                 : FurMark (VK) (built-in: YES)
+(16:36:37)	- renderer             : NVIDIA GeForce RTX 3090
+(16:36:37)	- 3D API               : Vulkan 1.4.351
+(16:36:37)	- resolution           : 1920x1080
+(16:36:37)	- antialiasing         : Off
+(16:36:37)	- frames               : 373617
+(16:36:37)	- duration             : 1800004 ms (0d 00:30:00)
+(16:36:37)	- FPS (min/avg/max)    : 206 / 208 / 230
+(16:36:37)	FurMark (GeeXLab engine) is shutting down...
+(16:36:37)	GraphX Core stopped ok.
+(16:36:37)	FurMark (GeeXLab engine) shutdown ok.

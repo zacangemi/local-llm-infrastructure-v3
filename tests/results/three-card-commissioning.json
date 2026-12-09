@@ -1,0 +1,79 @@
+{
+  "per_card_cuda_smoke_exit_codes": {
+    "Upper FE": 0,
+    "Lower FE": 0,
+    "INNO": 0
+  },
+  "fe_pair_180s_exit_codes": {
+    "Upper FE": 0,
+    "Lower FE": 0
+  },
+  "placement_session_sampled_peaks": {
+    "Upper FE": {
+      "gpu_core_c": 61.0,
+      "board_power_w": 249.84,
+      "link_modes_seen_gen_width": [
+        [
+          "1",
+          "16"
+        ],
+        [
+          "2",
+          "16"
+        ],
+        [
+          "4",
+          "16"
+        ]
+      ]
+    },
+    "Lower FE": {
+      "gpu_core_c": 52.0,
+      "board_power_w": 249.89,
+      "link_modes_seen_gen_width": [
+        [
+          "1",
+          "16"
+        ],
+        [
+          "2",
+          "16"
+        ],
+        [
+          "4",
+          "16"
+        ]
+      ]
+    },
+    "INNO": {
+      "gpu_core_c": 34.0,
+      "board_power_w": 114.18,
+      "link_modes_seen_gen_width": [
+        [
+          "1",
+          "16"
+        ],
+        [
+          "2",
+          "16"
+        ],
+        [
+          "4",
+          "16"
+        ]
+      ]
+    }
+  },
+  "three_card_qwen": {
+    "status": "PASS",
+    "context_capacity": 262144,
+    "largest_prompt_tested": 49000,
+    "inference_seconds": 960.2011381340001,
+    "vision_semantic_pass": true,
+    "vision_note": "Correct data inside Markdown JSON fence; not a strict raw-JSON formatting pass.",
+    "server_exit": 0,
+    "matching_kernel_errors": [],
+    "matching_server_errors": []
+  },
+  "generated_requests_in_16min_run": 29
+}

@@ -1,0 +1,28 @@
+{
+  "50k": {
+    "status": "PASS_WITH_EXISTING_VISION_FORMATTING_CAVEAT",
+    "context_limit": 50000,
+    "text_pass": true,
+    "tool_pass": true,
+    "vision_semantic_pass": true,
+    "vision_strict_plain_json_pass": false,
+    "all_four_generated_sequences_identical": true,
+    "server_exit": 0
+  },
+  "256k": {
+    "status": "PASS",
+    "context_limit": 262144,
+    "vision_retention_pass": true,
+    "boundary_usage": {
+      "completion_tokens": 255,
+      "prompt_tokens": 261873,
+      "total_tokens": 262128,
+      "prompt_tokens_details": {
+        "cached_tokens": 247348
+      }
+    },
+    "elapsed_seconds": 1135.3462433640007,
+    "server_exit": 0
+  },
+  "full_window_request_count": 26
+}

@@ -1,0 +1,35 @@
+device_index=0
+device_name=NVIDIA GeForce RTX 3090
+torch_version=2.14.0+cu130
+cuda_runtime=13.0
+total_vram_gib=23.610
+initial_free_vram_gib=23.346
+target_vram_gib=21.750
+coverage_percent=92.12
+chunk_mib=256
+chunk_count=87
+duration_seconds=600
+allocated_vram_gib=21.750
+progress_seconds=30.2 cycles=30 verified_tib=3.186
+progress_seconds=60.3 cycles=60 verified_tib=6.372
+progress_seconds=90.4 cycles=90 verified_tib=9.558
+progress_seconds=120.5 cycles=120 verified_tib=12.744
+progress_seconds=150.6 cycles=150 verified_tib=15.930
+progress_seconds=180.7 cycles=180 verified_tib=19.116
+progress_seconds=210.9 cycles=210 verified_tib=22.302
+progress_seconds=241.0 cycles=240 verified_tib=25.488
+progress_seconds=271.1 cycles=270 verified_tib=28.674
+progress_seconds=301.2 cycles=300 verified_tib=31.860
+progress_seconds=331.3 cycles=330 verified_tib=35.046
+progress_seconds=361.4 cycles=360 verified_tib=38.232
+progress_seconds=391.6 cycles=390 verified_tib=41.418
+progress_seconds=421.7 cycles=420 verified_tib=44.604
+progress_seconds=451.8 cycles=450 verified_tib=47.791
+progress_seconds=481.9 cycles=480 verified_tib=50.977
+progress_seconds=512.0 cycles=510 verified_tib=54.163
+progress_seconds=542.1 cycles=540 verified_tib=57.349
+progress_seconds=572.2 cycles=570 verified_tib=60.535
+PASS: completed 598 full verified pattern cycles
+elapsed_seconds=600.35
+verified_tib=63.508
+peak_allocated_gib=22.813

@@ -1,0 +1,4 @@
+card,motherboard_slot,linux_index_on_boot,before_service_w,limit_after_service_w,enforced_limit_after_service_w
+Upper FE,4,0,350,250,250
+Lower FE,7,1,350,250,250
+INNO,1,2,350,250,250

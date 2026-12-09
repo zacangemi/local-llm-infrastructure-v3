@@ -1,0 +1,13 @@
+device_index=0
+device_name=NVIDIA GeForce RTX 3090
+matrix_size=8192
+duration_seconds=120
+torch_version=2.14.0+cu130
+cuda_runtime=13.0
+progress_seconds=30.0 iterations=2150 verified_samples=[8192.0, 8192.0, 8192.0]
+progress_seconds=60.1 iterations=4280 verified_samples=[8192.0, 8192.0, 8192.0]
+progress_seconds=90.3 iterations=6390 verified_samples=[8192.0, 8192.0, 8192.0]
+PASS: completed 8460 verified iterations
+elapsed_seconds=120.06
+approx_tflops=77.48
+peak_allocated_mib=392.1

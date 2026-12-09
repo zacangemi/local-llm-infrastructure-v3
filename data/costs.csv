@@ -1,0 +1,5 @@
+date,item,usd_item,usd_protection,usd_shipping,usd_tax,usd_delivered,usd_spent_on_this_upgrade,source
+2024-11-03,RTX 3090 Founders Edition A,629.96,79.99,0.00,61.27,771.22,0.00,V2 historical itemized ledger
+2024-11-26,RTX 3090 Founders Edition B,699.99,79.99,0.00,54.60,834.58,0.00,V2 historical itemized ledger
+2026-04-21,Phanteks T30 add-on order (one spare across two orders),39.99,0.00,5.00,4.00,48.99,0.00,V2 historical itemized ledger
+2026-11-09,INNO3D GeForce RTX 3090 X3,1600.00,0.00,25.00,140.16,1765.16,1765.16,eBay order breakdown

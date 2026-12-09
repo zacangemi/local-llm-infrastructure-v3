@@ -1,0 +1,19 @@
+metric,ten_fans,eleven_fans,change_eleven_minus_ten
+Upper FE peak core C,60,61,1
+Upper FE peak fan %,31,31,0
+Upper FE median decode W,153.895,154.34,0.445
+Lower FE peak core C,43,44,1
+Lower FE peak fan %,31,31,0
+Lower FE median decode W,127.34,129.125,1.785
+INNO peak core C,72,72,0
+INNO peak fan %,50,48,-2
+INNO median decode W,158.085,157.17,-0.915
+CPU peak C,61.875,60.5,-1.375
+DIMMA1_Temp peak C,43,40,-3
+DIMMB1_Temp peak C,45,44,-1
+DIMMC1_Temp peak C,49,49,0
+DIMMD1_Temp peak C,55,54,-1
+DIMME1_Temp peak C,37,36,-1
+DIMMF1_Temp peak C,37,37,0
+DIMMG1_Temp peak C,38,38,0
+DIMMH1_Temp peak C,36,38,2

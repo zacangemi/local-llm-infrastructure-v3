@@ -1,0 +1,4 @@
+recipe,input_tokens,cached_input_tokens,output_tokens,prefill_tps,decode_tps,prefill_minutes_seconds_rounded
+Original,261872,0,256,171.9,30.8,25m23s
+Prefill optimized,261872,0,256,318.6,30.7,13m42s
+Performance Lab,261872,0,256,330.6,32.5,13m12s

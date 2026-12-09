@@ -1,0 +1,11 @@
+phase,card,samples,elapsed_s,sw_thermal_delta_s,min_core_c,max_core_c,median_board_w,sampled_active_thermal_flags
+baseline_idle,FE control,47,14.926781,0.0,30,31,19.347,0
+baseline_idle,INNO,47,14.924369,9.996822976,41,41,23.824,0
+light_cuda_1,FE control,98,30.151622,0.0,31,31,19.366,0
+light_cuda_1,INNO,98,30.151388,0.0,43,48,116.685,0
+released_idle_1,FE control,108,34.645426,0.0,31,31,19.285,0
+released_idle_1,INNO,108,34.651355,17.963607456,37,48,23.901,0
+light_cuda_2,FE control,94,30.032479,0.0,31,31,19.675,0
+light_cuda_2,INNO,94,30.022177,0.0,37,44,114.7935,0
+released_idle_2,FE control,104,34.722343,0.0,31,31,19.621,0
+released_idle_2,INNO,104,34.727627,19.942441024,35,44,23.884,0
