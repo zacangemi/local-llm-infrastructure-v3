@@ -6,11 +6,19 @@ My third RTX 3090 cost more than my first two combined. The feature I paid for w
 
 [Read the published blog post](https://blog.zacharycangemi.com/2026/12/08/what-it-took-to-fit-a-third-rtx-3090-in-my-ai-workstation/) · [Full engineering write-up](docs/third-rtx-3090.md) · [Test methods and results](tests/README.md) · [Download the measurements](data/README.md)
 
+<img src="assets/images/three-3090s-installed.jpg" alt="Three RTX 3090s installed in the workstation. The INNO3D sits in slot 1 with an open row beneath its fans, above the two Founders Editions in slots 4 and 7." width="520">
+
+*The layout I kept. The INNO in slot 1, an open row under its fans, then the two Founders Editions in slots 4 and 7.*
+
 ![Rear expansion rows before and after the upgrade. The intake gap moves from row 6 between the two Founders Editions to row 3 below the INNO.](assets/images/third-3090-slot-layout.png)
 
 ## Buying the card
 
 On November 6, 2026, I bid $1,600 on an INNO3D RTX 3090 X3. The winning bid displayed was $1,606. I asked the seller about a second unit of the same model. On November 9, I bought it for $1,600 Buy It Now, plus $25 shipping and $140.16 tax. My original FEs had cost $629.96 and $699.99 before extras. I already owned the PSU, both GPU power cables for the INNO and the spare case fan. [Itemized costs](data/costs.csv)
+
+![Front of the INNO3D GeForce RTX 3090 X3, a two-slot card with three axial fans.](assets/images/inno3d-x3-front.jpg)
+
+*The INNO3D GeForce RTX 3090 X3. Three fans, two slots.*
 
 ## The three configurations I actually tested
 
@@ -34,6 +42,10 @@ The case has eleven rear expansion rows. A three-slot FE in motherboard connecto
 | What did the third GPU buy in Qwen? | About 21.1 GiB more main-model weights on GPU. Raw decode rose from **42.61 to 52.62 tok/s** near the start and **19.49 to 20.99 tok/s** at 261,873 input tokens. The two-card and three-card configurations also differed in placement and power caps. [Run conditions and results](docs/third-rtx-3090.md#what-the-capacity-bought-in-llamacpp) |
 
 The eleventh Phanteks T30 was already on the shelf. Routing motherboard power cables through the highest opening pulled them too tight. I left the cables in right-side position 2 and daisy-chained the new intake in position 1 to the fans in positions 3 and 4. That gave me four front and three side intakes, plus three top and one rear exhaust. The Noctua CPU cooler is separate.
+
+![The whole workstation with the side panel off, showing all three RTX 3090s and the eleven case fans.](assets/images/three-3090s-eleven-fans.jpg)
+
+*All three cards and all eleven fans, with the side panel off.*
 
 ![GPU core, CPU and hottest system DIMM temperatures over both matched full-context replays, one chart per fan layout.](assets/images/cooling-replays.png)
 

@@ -14,6 +14,14 @@ In November 2026 I expanded this workstation from two 24 GiB RTX 3090 Founders E
 
 My two November 2024 Founders Editions cost $629.96 and $699.99 before protection plans and tax. On November 6, 2026, I missed an eBay auction for the INNO at $1,606 against my $1,600 bid. I asked the seller if he had another of that exact two-slot model. On November 9 he listed a second unit for $1,600 Buy It Now. I bought it two minutes and 34 seconds after his message. Shipping was $25 and sales tax was $140.16, bringing the upgrade to **$1,765.16 delivered**. The $270.05 premium over both original FEs combined compares card prices before extras. The original ledger records the two-card build at the time it was assembled. [Upgrade ledger](../data/costs.csv) · [Original V2 bill of materials](https://github.com/zacangemi/local-llm-infrastructure-v2/blob/main/data/bill-of-materials.csv)
 
+![Front of the INNO3D GeForce RTX 3090 X3, a two-slot card with three axial fans.](../assets/images/inno3d-x3-front.jpg)
+
+*The INNO3D GeForce RTX 3090 X3. Three fans, two slots.*
+
+![Backplate of the INNO3D GeForce RTX 3090 X3 as it arrived, with the serial number label covered.](../assets/images/inno3d-x3-backplate.jpg)
+
+*The back of the card as it arrived. I covered the serial number.*
+
 ## Physical placement
 
 ![Side-by-side map of the eleven case rows in the two-FE build and the three-card build. The intake gap moves from row 6 to row 3.](../assets/images/third-3090-slot-layout.png)
@@ -27,6 +35,18 @@ My two November 2024 Founders Editions cost $629.96 and $699.99 before protectio
 | 10–11 | — | Vented covers, PSU below | — |
 
 Row 3 is internally free behind a perforated cover. The two FE brackets are consecutive. Their coolers combine rear exhaust and flow-through airflow. The INNO uses three axial fans. Its intake got the available gap. Trying the INNO below the motherboard left too little clearance above the PSU to qualify that arrangement. A two-slot blower and a riser-mounted card were purchase alternatives. An October 26 stock check found the Gigabyte RTX 3090 TURBO marked sold out at $1,199. A later overseas offer at $1,349 still lacked a verified unit, landed price and return terms. The eBay follow-up gave me a specific two-slot card and a return window for testing. Only the direct-connect layout above was validated with three cards. The original two-card photograph shows the earlier separation. [Earlier build photo](../assets/images/gpu-slot-gap.jpg) · [Case specifications](https://phanteks.com/product/enthoo-pro-2-server-edition-tg/) · [Motherboard slot map](https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E23789_Pro_WS_WRX90E-SAGE_SE_EM_V2_WEB.pdf#page=22)
+
+<img src="../assets/images/trial-fit-above-psu.jpg" alt="Trial fit with the two Founders Editions in slots 3 and 7 and the INNO3D resting in the last two case rows above the power supply, not connected." width="520">
+
+*The trial fit. The Founders Editions are in slots 3 and 7, and the INNO is resting in the last two case rows above the PSU. The board has no connector down there, so the card isn’t plugged into anything here. Running it in this spot would have taken a riser.*
+
+![Close-up of the gap between the INNO3D and the power supply shroud during the trial fit.](../assets/images/trial-fit-psu-clearance.jpg)
+
+*How close the INNO sat to the PSU shroud in that trial fit.*
+
+<img src="../assets/images/three-3090s-installed.jpg" alt="Three RTX 3090s installed in the workstation. The INNO3D sits in slot 1 with an open row beneath its fans, above the two Founders Editions in slots 4 and 7." width="520">
+
+*The layout I kept. The INNO in slot 1, an open row under its fans, then the two Founders Editions in slots 4 and 7.*
 
 ## Used-card acceptance, November 18
 
@@ -66,6 +86,10 @@ After the stock-power tests I shut down, moved the INNO from slot 7 to 1, moved 
 With ten case fans installed, each GPU passed a short CUDA and VRAM check. I then loaded the two adjacent FEs together for 180 seconds with the INNO idle. The upper FE peaked at 61 °C core and the lower at 52 °C, with no calculation mismatches or sampled active thermal limits. Next, all three ran Qwen for 16 minutes, including 29 measured 512-token generations. The separate full-window raw replay followed that evening.
 
 On November 19 I installed the eleventh T30 in the top right-side opening. I left the motherboard power cables in right-side position 2, set the new fan to Advanced and daisy-chained it to the existing intakes in positions 3 and 4. It spun and faced the same way as the other two. The owner observed the matching logo orientation through the glass. The intended direction was intake. The exact motherboard header and airflow rate were unmeasured. The spare came from the earlier fan orders, so installation added $0 to this upgrade’s purchase total. I kept four front intakes, three top exhausts and one rear exhaust. After this shutdown the boot log recorded all three cards starting at 350 W. The boot service reapplied 250 W by UUID and verified each limit. Their combined 750 W budget excludes the CPU, board, fans and PSU losses. No wall-power measurement accompanied these replays.
+
+![The whole workstation with the side panel off, showing all three RTX 3090s and the eleven case fans.](../assets/images/three-3090s-eleven-fans.jpg)
+
+*All three cards and all eleven fans, with the side panel off.*
 
 | Peak sensor reading | Raw Qwen, 10 fans | Qwen DFlash depth 5, 10 fans | Same DFlash replay, 11 fans |
 |---|---:|---:|---:|
