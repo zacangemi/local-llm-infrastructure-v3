@@ -1,4 +1,4 @@
-# Three RTX 3090s in a closed Threadripper workstation
+# Adding a Third RTX 3090 to My AI Cluster
 
 My third RTX 3090 cost more than my first two combined. The feature I paid for was its two-slot cooler. It gave me 72 GiB of aggregate GPU memory and left an intake gap for the top card, all inside the Phanteks case I already owned.
 
