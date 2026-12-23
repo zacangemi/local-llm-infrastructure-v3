@@ -1,5 +1,7 @@
 # Adding a Third RTX 3090 to My AI Cluster
 
+[![Repository validation](https://github.com/zacangemi/local-llm-infrastructure-v3/actions/workflows/validate.yml/badge.svg)](https://github.com/zacangemi/local-llm-infrastructure-v3/actions/workflows/validate.yml)
+
 My third RTX 3090 cost more than my first two combined. The feature I paid for was its two-slot cooler. It gave me 72 GiB of aggregate GPU memory and left an intake gap for the top card, all inside the Phanteks case I already owned.
 
 **The upgrade cost $1,765.16 delivered.** I accepted the used INNO3D for daily inference after testing it at its stock 350 W limit, then testing the three cards together at 250 W each. On a subsequent DeepSeek AutoLab coding job, the three GPU cores peaked at **69, 52 and 40 °C** from top to bottom.
